@@ -10,7 +10,7 @@
   user-select: none;
 }
 
-/* ── Card wrapper ── */
+/* â”€â”€ Card wrapper â”€â”€ */
 .card-wrapper {
   position: relative;
   width: min(90vw, 820px);
@@ -30,13 +30,13 @@
   -webkit-backface-visibility: hidden;
 }
 
-/* Front face — no rotation */
+/* Front face â€” no rotation */
 .card-front {
   transform: rotateY(0deg);
   z-index: 2;
 }
 
-/* Inside face — starts flipped */
+/* Inside face â€” starts flipped */
 .card-inside {
   transform: rotateY(180deg);
   z-index: 1;
@@ -47,7 +47,7 @@
   transform: rotateY(-180deg);
 }
 
-/* ── Hints ── */
+/* â”€â”€ Hints â”€â”€ */
 .click-hint {
   position: fixed;
   bottom: 32px;
@@ -57,35 +57,11 @@
   font-size: 0.75rem;
   letter-spacing: 0.15em;
   color: #9b6dbd;
-  opacity: 1;
-  transition: opacity 0.4s ease;
   pointer-events: none;
   animation: pulseHint 2.4s ease-in-out infinite;
-}
-
-.hint-hidden {
-  opacity: 0;
-}
-
-.close-hint {
-  position: fixed;
-  bottom: 32px;
-  left: 50%;
-  transform: translateX(-50%);
-  font-family: 'DM Mono', monospace;
-  font-size: 0.75rem;
-  letter-spacing: 0.15em;
-  color: #9b6dbd;
-  pointer-events: none;
-  animation: fadeInHint 0.6s ease forwards, pulseHint 2.4s ease-in-out 0.6s infinite;
 }
 
 @keyframes pulseHint {
   0%, 100% { opacity: 0.55; }
   50% { opacity: 1; }
-}
-
-@keyframes fadeInHint {
-  from { opacity: 0; transform: translateX(-50%) translateY(8px); }
-  to   { opacity: 1; transform: translateX(-50%) translateY(0); }
 }
