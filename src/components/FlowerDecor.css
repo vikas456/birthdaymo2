@@ -1,0 +1,10 @@
+.flower-decor {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.fd-top-left    { top: -8px; left: -8px; }
+.fd-top-right   { top: -8px; right: -8px; }
+.fd-bottom-left { bottom: -8px; left: -8px; }
+.fd-bottom-right{ bottom: -8px; right: -8px; }

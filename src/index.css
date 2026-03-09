@@ -1,0 +1,44 @@
+:root {
+  --lilac: #c8a0d8;
+  --lilac-light: #e8d5f0;
+  --lilac-pale: #f5eefa;
+  --lilac-deep: #9b6dbd;
+  --lilac-dark: #6b3d8f;
+  --cream: #fdf8ff;
+  --blush: #f2dff5;
+  --green-soft: #d4edd8;
+  --gold: #e8c97a;
+  --text-dark: #2d1a3e;
+  --text-mid: #6b4d7f;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: linear-gradient(135deg, #ede0f7 0%, #f5eefa 40%, #e8d5f0 70%, #dbc8ee 100%);
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--text-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
